@@ -15,6 +15,12 @@ test('reject contradictory lifecycle records and missing evidence', () => {
  assert.ok(validateProject({...base,status:'Announced wind-down',end:'2027'}).length);
  assert.deepEqual(validateProject({...base,status:'Announced wind-down',end:'2027',announcementDate:'2026-11-06'}),[]);
 });
+test('shelved projects require evidence for the pause', () => {
+ const shelved = {...base,status:'Shelved',sources:[{supports:'start'},{supports:'pause'}]};
+ assert.deepEqual(validateProject(shelved),[]);
+ assert.ok(validateProject({...shelved,sources:base.sources}).length);
+ assert.ok(validateProject({...shelved,end:'2027'}).length);
+});
 test('search composes with category and status filters', () => {
  const p = {search:'cybertruck stainless steel pickup',category:'Vehicles',status:'Announced wind-down'};
  assert.ok(matchesProject(p,'  CYBERTRUCK  ','Vehicles','Announced wind-down'));

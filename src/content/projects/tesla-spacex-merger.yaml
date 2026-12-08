@@ -1,0 +1,19 @@
+name: "Tesla–SpaceX merger"
+category: "Businesses"
+status: "Cancelled"
+start: "2026-10-20"
+end: "2026-12-07"
+description: "Tesla and SpaceX called off merger talks after failing to agree on valuation and other terms."
+details: "Both boards formed special committees to explore a potential merger. On December 7, 2026, both companies disclosed that they had ended negotiations without reaching a deal and had dissolved their committees."
+dateNote: "The start date is SpaceX’s public disclosure of the committees on its earnings call. The end date is when both companies filed to confirm the talks had ended."
+lastVerified: "2026-12-08"
+sources:
+  - title: "SpaceX quarterly report confirming the October 20 announcement"
+    url: "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
+    supports: start
+  - title: "Tesla Form 8-K confirming the end of merger talks"
+    url: "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+    supports: ending
+  - title: "SpaceX Form 8-K confirming the end of its merger review"
+    url: "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm"
+    supports: ending

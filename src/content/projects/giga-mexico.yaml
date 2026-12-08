@@ -1,0 +1,22 @@
+name: "Giga Mexico"
+category: "Infrastructure"
+status: "Shelved"
+start: "2023-03-01"
+end: "2024-07-23"
+description: "Tesla’s planned EV factory in Santa Catarina, Nuevo León, was never built and has no restart date."
+details: "Tesla announced the factory at its 2023 Investor Day. In July 2024, Elon Musk put the plan on hold, citing the prospect of U.S. tariffs on cars made in Mexico. In November 2026, Nuevo León Governor Samuel García said the original factory remained paused and described talks about a possible data center. Expansión subsequently reported the factory as cancelled, citing an industry association. Tesla has yet to announce a formal cancellation."
+dateNote: "The dates mark Tesla’s Investor Day announcement and Musk’s disclosure of the pause on Tesla’s second-quarter earnings call."
+lastVerified: "2026-12-08"
+sources:
+  - title: "Tesla Investor Day: Mexico factory announcement"
+    url: "https://www.youtube.com/watch?v=Hl1zEzVUV7w&t=11004s"
+    supports: start
+  - title: "The Logistics World: timeline of the factory plan and July 2024 pause"
+    url: "https://thelogisticsworld.com/actualidad-logistica/gigafactory-mexico-que-se-sabe-proyecto-tesla-nuevo-leon/"
+    supports: pause
+  - title: "Players of Life: Nuevo León governor discusses a possible data center"
+    url: "https://playersoflife.com/monterrey/tesla-nuevo-leon-data-center-enero-2027/"
+    supports: context
+  - title: "Expansión: the unrealized Tesla factory and its effect on suppliers"
+    url: "https://expansion.mx/empresas/2026/12/03/industria-plastico-mexico-caida-inversion-extranjera-directa"
+    supports: context

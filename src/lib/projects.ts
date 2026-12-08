@@ -11,4 +11,4 @@ export function dateLabel(value: string): string {
   const [year, month, day] = value.split('-').map(Number);
   return new Intl.DateTimeFormat('en', { month: 'short', year: 'numeric', ...(day ? { day: 'numeric' as const } : {}), timeZone: 'UTC' }).format(new Date(Date.UTC(year, month - 1, day || 1)));
 }
-export const statusClass = (status: string) => status === 'Announced wind-down' ? 'pending' : status === 'Absorbed brand' ? 'absorbed' : 'ended';
+export const statusClass = (status: string) => status === 'Announced wind-down' || status === 'Shelved' ? 'pending' : status === 'Absorbed brand' ? 'absorbed' : 'ended';

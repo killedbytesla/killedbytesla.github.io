@@ -1,4 +1,4 @@
-export const statuses = ['Discontinued', 'Cancelled', 'Announced wind-down', 'Absorbed brand'];
+export const statuses = ['Discontinued', 'Cancelled', 'Shelved', 'Announced wind-down', 'Absorbed brand'];
 export const categories = ['Vehicles', 'Energy', 'Infrastructure', 'Accessories', 'Businesses'];
 export function validDate(value) {
   if (!/^\d{4}(-\d{2})?(-\d{2})?$/.test(value)) return false;
@@ -12,10 +12,11 @@ export function validateProject(data) {
   for (const key of ['start', 'end', 'lastVerified']) if (!validDate(data[key])) errors.push(`Invalid ${key}`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(data.lastVerified)) errors.push('lastVerified needs a full date');
   if (data.start > data.end) errors.push('End precedes start');
-  if (data.status !== 'Announced wind-down' && data.end > data.lastVerified) errors.push('Completed ending is in the future');
+  if (data.status !== 'Announced wind-down' && data.end > data.lastVerified) errors.push(data.status === 'Shelved' ? 'Pause is in the future' : 'Completed ending is in the future');
   if (data.status === 'Announced wind-down' && !data.announcementDate) errors.push('Wind-down needs announcementDate');
   if (data.announcementDate && (!validDate(data.announcementDate) || data.announcementDate > data.lastVerified)) errors.push('Invalid announcementDate');
-  if (!data.sources?.some(s => s.supports === 'ending')) errors.push('An ending source is required');
+  const endEvidence = data.status === 'Shelved' ? 'pause' : 'ending';
+  if (!data.sources?.some(s => s.supports === endEvidence)) errors.push(`Missing source for the ${endEvidence}`);
   if (!data.sources?.some(s => s.supports === 'start')) errors.push('A start source is required');
   return errors;
 }

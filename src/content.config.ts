@@ -10,7 +10,7 @@ const projects = defineCollection({
     start: z.string(), end: z.string(), endLabel: z.string().optional(),
     announcementDate: z.string().optional(), dateNote: z.string().min(10),
     details: z.string().min(20), lastVerified: z.string(),
-    sources: z.array(z.object({ title: z.string().min(1), url: z.url().refine(u => u.startsWith('https://')), supports: z.enum(['start', 'ending', 'context']) })).min(2)
+    sources: z.array(z.object({ title: z.string().min(1), url: z.url().refine(u => u.startsWith('https://')), supports: z.enum(['start', 'ending', 'pause', 'context']) })).min(2)
   }).superRefine((data, ctx) => { for (const message of validateProject(data)) ctx.addIssue({code: 'custom', message}); })
 });
 export const collections = { projects };
