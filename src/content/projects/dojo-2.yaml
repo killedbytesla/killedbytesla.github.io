@@ -1,0 +1,19 @@
+name: "Dojo 2"
+category: "Infrastructure"
+status: "Cancelled"
+start: "2024-01-24"
+end: "2025-08-10"
+description: "Tesla’s planned second-generation AI training supercomputer, designed around its D2 chip."
+details: "Tesla planned to scale up its in-house AI training with a second Dojo supercomputer. In August 2025, Elon Musk confirmed that Tesla had shut down the Dojo effort and dropped Dojo 2 as it shifted its chip strategy toward AI6. Tesla later restarted work on Dojo 3 and confirmed that program was active in its first-quarter 2026 update."
+dateNote: "The start marks Tesla’s January 2024 earnings call where Musk discussed plans for Dojo 2. The end marks his public confirmation of the shutdown."
+lastVerified: "2026-12-08"
+sources:
+  - title: "TechCrunch: timeline of Tesla’s Dojo program"
+    url: "https://techcrunch.com/2025/09/02/teslas-dojo-a-timeline/"
+    supports: start
+  - title: "TechCrunch: Musk confirms Dojo shutdown"
+    url: "https://techcrunch.com/2025/08/11/elon-musk-confirms-shutdown-of-tesla-dojo-an-evolutionary-dead-end/"
+    supports: ending
+  - title: "Tesla first-quarter 2026 update: Dojo 3 development"
+    url: "https://ir.tesla.com/_flysystem/s3/sec/000162828026026551/tsla-20260422-gen.pdf#page=10"
+    supports: context

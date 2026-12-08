@@ -1,0 +1,16 @@
+name: "Solar subscription"
+category: "Energy"
+status: "Discontinued"
+start: "2019-08"
+end: "2021-09"
+description: "A U.S. residential solar rental with a monthly fee and no long-term commitment."
+details: "Tesla began offering the subscription in select U.S. markets in 2019. Customers could get rooftop panels installed without paying the purchase price up front. By September 2021, Tesla had removed the subscription from its online ordering options for new customers. Tesla continued offering residential solar."
+dateNote: "The start is the U.S. rollout month. The end is when the withdrawal from new orders was reported."
+lastVerified: "2026-12-08"
+sources:
+  - title: "Green Car Reports: Tesla launches residential solar rentals"
+    url: "https://www.greencarreports.com/news/1124625_tesla-offers-new-solar-rental-program"
+    supports: start
+  - title: "Electrek: Tesla removes the subscription from new orders"
+    url: "https://electrek.co/2021/09/10/tesla-tsla-discontinues-solar-subscription-service/"
+    supports: ending

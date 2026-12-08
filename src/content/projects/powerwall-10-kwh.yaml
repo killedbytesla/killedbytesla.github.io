@@ -1,0 +1,16 @@
+name: "10 kWh Powerwall"
+category: "Energy"
+status: "Discontinued"
+start: "2015-04-30"
+end: "2016-03"
+description: "The first-generation Powerwall variant designed primarily for occasional backup power."
+details: "Tesla unveiled the $3,500 backup battery alongside a smaller 7 kWh model for daily cycling. In March 2016, Tesla confirmed it had dropped the 10 kWh version and would focus on the 7 kWh model, which could also be configured for backup."
+dateNote: "The start is the announcement date. The end is the month Tesla publicly confirmed that it had dropped the variant."
+lastVerified: "2026-12-08"
+sources:
+  - title: "Congressional Research Service: announcement of the 10 kWh Powerwall"
+    url: "https://www.everycrsreport.com/reports/IN10271.html"
+    supports: start
+  - title: "Ars Technica: Tesla drops the 10 kWh backup model"
+    url: "https://arstechnica.com/information-technology/2016/03/tesla-wont-be-making-10kwh-powerwallsits-7kwh-batteries-only-for-now/"
+    supports: ending

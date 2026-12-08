@@ -1,0 +1,16 @@
+name: "Model S 40 kWh battery"
+category: "Vehicles"
+status: "Cancelled"
+start: "2011-12-20"
+end: "2013-04-01"
+description: "The planned 40 kWh battery pack for the original entry-level Model S."
+details: "Tesla cancelled production of the physical 40 kWh battery after only four percent of customers selected it. Customers who had ordered the option received cars with a 60 kWh pack whose usable capacity was limited in software and could be unlocked later."
+dateNote: "The start is Tesla’s publication of detailed Model S specifications and pricing. The end is the public release of Tesla’s cancellation announcement."
+lastVerified: "2026-12-08"
+sources:
+  - title: "Automotive News: Tesla publishes Model S specifications and prices"
+    url: "https://www.autoweek.com/news/a1978396/tesla-model-s-starts-57400-tops-out-92400-when-sales-start-2012/"
+    supports: start
+  - title: "Tesla press release: 40 kWh battery production cancelled"
+    url: "https://www.globenewswire.com/de/news-release/2013/04/01/1034956/0/en/Tesla-Model-S-Sales-Exceed-Target.html"
+    supports: ending

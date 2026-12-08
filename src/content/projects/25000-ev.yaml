@@ -1,0 +1,19 @@
+name: "$25,000 EV"
+category: "Vehicles"
+status: "Cancelled"
+start: "2020-09-22"
+end: "2024-04-05"
+description: "The proposed standalone $25,000 Tesla for human drivers, sometimes called Model 2."
+details: "Elon Musk presented the $25,000 price target at Tesla’s 2020 Battery Day. In April 2024, Reuters reported that Tesla had dropped plans for the new passenger car while continuing work on a robotaxi using the same small-vehicle platform. Musk initially disputed the report. On Tesla’s October 2024 earnings call, he dismissed the case for a conventional $25,000 model and pointed instead to Cybercab."
+dateNote: "The start is Tesla’s Battery Day presentation. The end is the date Reuters first reported the decision."
+lastVerified: "2026-12-08"
+sources:
+  - title: "Consumer Reports: Tesla’s $25,000 EV announcement at Battery Day"
+    url: "https://www.consumerreports.org/hybrids-evs/tesla-plans-to-offer-a-25000-ev-in-three-years-with-improved-battery-technology/"
+    supports: start
+  - title: "Reuters: Tesla scraps the low-cost car plan"
+    url: "https://www.investing.com/news/stock-market-news/exclusivetesla-scraps-lowcost-car-plans-amid-fierce-chinese-ev-competition-3367940"
+    supports: ending
+  - title: "Reuters: Musk discusses the $25,000 car on Tesla’s October earnings call"
+    url: "https://www.investing.com/news/stock-market-news/musk-now-says-its-pointless-to-build-a-25000-tesla-for-human-drivers-3701721"
+    supports: context
